@@ -32,7 +32,7 @@ const PRODUCTS = [
     tagline: "מחשב עסקי דק וקל, כ-1.2 ק\"ג · ‏16GB · ‏Windows 11 Pro · שנת אחריות",
     specs: ["מסך 14 אינץ' Full HD", "Intel Core i5-1145G7 vPro", "16GB זיכרון", "256GB SSD NVMe", "Windows 11 Pro · קל: כ-1.2 ק\"ג", "מחודש · מצב מעולה · שנת אחריות"] },
   { sku: "LAT5320-2IN1-I5-8-512-R", cat: "refurbished", also: ['business'], brand: "Dell", name: "Dell Latitude 5320 2-in-1 מחודש · i5-1145G7 · 8GB · 512GB",
-    img: "images/latitude-5320-2in1/01.jpg", page: "laptop-dell-latitude-5320-2in1-i5-1145g7-8gb-512gb-refurbished.html", price: "1,790", deal: "מסך מגע מתהפך",
+    img: "images/latitude-5320-2in1/01.jpg", page: "laptop-dell-latitude-5320-2in1-i5-1145g7-8gb-512gb-refurbished.html", price: "1,890", deal: "מסך מגע מתהפך",
     tagline: "מחשב עסקי 2 ב-1 עם מסך מגע מתהפך · ‏512GB · חצי שנת אחריות",
     specs: ["מסך מגע 13.3 אינץ' מתהפך 360°", "Intel Core i5-1145G7 vPro", "8GB זיכרון", "512GB SSD NVMe", "2× Thunderbolt 4 · Wi-Fi 6", "מחודש · חצי שנת אחריות"] },
   { sku: "LAT5320-I7-16-512-T-R", cat: "refurbished", also: ['business'], brand: "Dell", name: "Dell Latitude 5320 מחודש · i7-1185G7 · 16GB · 512GB · מגע",
