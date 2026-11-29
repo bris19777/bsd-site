@@ -1,5 +1,5 @@
 // מציאון: נוצר אוטומטית על ידי skill update-deals. לא לערוך ידנית.
-// עודכן: 2026-10-20
+// עודכן: 2026-11-29
 const DEALS = [
   {
     "sku": "MZ-E14-GEN5",
@@ -49,30 +49,6 @@ const DEALS = [
     "soldOut": true
   },
   {
-    "sku": "MZ-E14-GEN7",
-    "cat": "deals",
-    "brand": "Lenovo",
-    "name": "Lenovo ThinkPad E14 Gen 7 · Ryzen 5 230",
-    "img": "images/deals/e14-gen7/01.jpg",
-    "page": "deal-e14-gen7.html",
-    "price": "3,100",
-    "deal": "חדש באריזה",
-    "tagline": "חדש לגמרי, באריזה סגורה (ניילון)",
-    "specs": [
-      "Ryzen 5 230",
-      "16GB DDR5",
-      "512GB SSD",
-      "14 אינץ'",
-      "מצב 10/10",
-      "יתרת אחריות יצרן: 27 חודשים"
-    ],
-    "zap": {
-      "price": "4,449",
-      "label": "ThinkPad E14 Gen 7 חדש (גרסת Intel, ‏512GB)"
-    },
-    "soldOut": true
-  },
-  {
     "sku": "MZ-THINKBOOK14-G8",
     "cat": "deals",
     "brand": "Lenovo",
@@ -88,10 +64,10 @@ const DEALS = [
       "512GB SSD",
       "14 אינץ'",
       "מצב 10/10",
-      "יתרת אחריות יצרן: 27 חודשים"
+      "3 שנות אחריות"
     ],
     "zap": {
-      "price": "4,449",
+      "price": "4,995",
       "label": "מחשב עסקי חדש של Lenovo עם אותו מעבד (ThinkPad E14 Gen 7, ‏Ultra 5 225U)"
     }
   },
@@ -185,7 +161,7 @@ const DEALS = [
       "אחריות BSD לחצי שנה"
     ],
     "zap": {
-      "price": "8,250",
+      "price": "8,251",
       "label": "המחשב הנייד החדש הזול ביותר עם מסך שני מובנה (ASUS Zenbook Duo)"
     }
   },
@@ -235,7 +211,7 @@ const DEALS = [
       "אחריות BSD לחצי שנה"
     ],
     "zap": {
-      "price": "4,664",
+      "price": "6,547",
       "label": "ASUS Zenbook 14 OLED חדש באותה תצורה (Ultra 7, ‏16GB, ‏1TB)"
     },
     "also": [
