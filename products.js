@@ -189,6 +189,10 @@ const PRODUCTS = [
     price: "3,990", was: "5,000", wasApprox: true, deal: "מחשב חדש", stockLow: "יחידות בודדות במלאי",
     tagline: "מחשב עסקי חדש · תקן צבאי ו-3 שנות אחריות",
     specs: ["AMD Ryzen 5 220: ‏6 ליבות", "16GB DDR5 (עד 64GB)", "512GB SSD NVMe", "מסך 14 אינץ' FHD+ ‏16:10", "‏MIL-STD-810H · ‏1.36 ק\"ג", "3 שנות אחריות יצרן"] },
+  { sku: "TB14G7-R5-7535HS-16-512", cat: "business", brand: "Lenovo", name: "Lenovo ThinkBook 14 G7 · Ryzen 5 7535HS · 16GB · 512GB",
+    img: "images/thinkbook14-g7-arp/01.jpg", page: "laptop-lenovo-thinkbook14-g7-ryzen5-7535hs-16gb-512gb.html", price: "2,990", deal: "גוף אלומיניום · Ryzen 5",
+    tagline: "מחשב עסקי עם גוף אלומיניום, מעבד Ryzen 5 מסדרת HS ו-16GB DDR5",
+    specs: ["מסך 14 אינץ' WUXGA ‏16:10", "AMD Ryzen 5 7535HS", "16GB DDR5 (עד 64GB)", "512GB SSD NVMe", "גוף אלומיניום · טביעת אצבע", "USB4 · ‏HDMI 2.1 · רשת קווית"] },
   { sku: "E14G6-R5-512", cat: "business", brand: "Lenovo ThinkPad", name: "Lenovo ThinkPad E14 Gen 6 · Ryzen 5 · 16GB",
     img: "images/deals/e14-gen6/01.jpg", page: "laptop-thinkpad-e14-gen6-ryzen5-7535u.html", soldOut: true, // חסר זמנית במלאי: להחזיר price: "2,690" ולמחוק את soldOut
    
@@ -487,6 +491,10 @@ const PRODUCTS = [
     img: "images/loq15irx9/01.jpg", page: "laptop-lenovo-loq15-i5-13450hx-rtx4050-16gb-display.html", price: "4,690", deal: "מחשב תצוגה",
     tagline: "מחשב תצוגה במחיר נמוך: RTX 4050 עם 16GB ו-1TB",
     specs: ["Intel Core i5-13450HX ‏(10 ליבות)", "RTX 4050 6GB", "16GB DDR5 · ‏1TB SSD", "מסך 15.6 אינץ' ‏144Hz", "מקלדת RGB · רשת RJ-45", "מחשב תצוגה · כולל התקנות"] },
+  { sku: "LOQ15-I5-4050-24-D", cat: "arch", also: ["gaming"], brand: "Lenovo", name: "Lenovo LOQ 15 · i5-13450HX · RTX 4050 · 24GB · מחשב תצוגה",
+    img: "images/loq15irx9/01.jpg", page: "laptop-lenovo-loq15-i5-13450hx-rtx4050-24gb-display.html", price: "4,990", deal: "מחשב תצוגה · 24GB",
+    tagline: "מחשב תצוגה במחיר נמוך: RTX 4050 עם 24GB ו-1TB",
+    specs: ["Intel Core i5-13450HX ‏(10 ליבות)", "RTX 4050 6GB", "24GB DDR5 · ‏1TB SSD", "מסך 15.6 אינץ' ‏144Hz", "מקלדת RGB · רשת RJ-45", "מחשב תצוגה · כולל התקנות"] },
   { sku: "6318", cat: "arch", also: ["gaming"], brand: "Lenovo", name: "Lenovo LOQ 15 · i7-13650HX · RTX 3050 · 16GB",
     img: "images/loq15irx9/01.jpg", page: "laptop-lenovo-loq15-i7-13650hx-rtx3050-16gb.html", price: "5,190", deal: "המחיר הנמוך ב-LOQ",
     tagline: "מחשב גיימינג עם i7 מסדרת HX במחיר נגיש",
