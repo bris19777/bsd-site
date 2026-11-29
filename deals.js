@@ -79,7 +79,7 @@ const DEALS = [
     "name": "Lenovo ThinkBook 14 G8 · Ultra 5 225U",
     "img": "images/deals/thinkbook14-g8/01.jpg",
     "page": "deal-thinkbook14-g8.html",
-    "price": "3,100",
+    "price": "3,190",
     "deal": "חדש באריזה",
     "tagline": "חדש לגמרי, באריזה סגורה (ניילון)",
     "specs": [
@@ -116,29 +116,6 @@ const DEALS = [
     "zap": {
       "price": "2,648",
       "label": "Dell Vostro 14 חדש (V3440, ‏i5-1334U, ‏512GB)"
-    }
-  },
-  {
-    "sku": "MZ-THINKBOOK13S-G2",
-    "cat": "deals",
-    "brand": "Lenovo",
-    "name": "Lenovo ThinkBook 13s · i5-1135G7",
-    "img": "images/deals/thinkbook13s-g2/01.jpg",
-    "page": "deal-thinkbook13s-g2.html",
-    "price": "1,500",
-    "deal": "מצב 8/10",
-    "tagline": "ThinkBook עסקי במחיר מציאה",
-    "specs": [
-      "i5-1135G7",
-      "16GB DDR4",
-      "512GB SSD",
-      "13.3 אינץ'",
-      "מצב 8/10",
-      "אחריות BSD לחצי שנה"
-    ],
-    "zap": {
-      "price": "3,788",
-      "label": "Lenovo ThinkBook 14 חדש (G7, ‏Ultra 5 125U)"
     }
   },
   {
