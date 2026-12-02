@@ -44,7 +44,7 @@ const PRODUCTS = [
     tagline: "i7 דור 11, ‏16GB ומסך מגע · סוללה חדשה מקורית",
     specs: ["מסך מגע 13.3 אינץ' Full HD", "Intel Core i7-1185G7 vPro", "16GB זיכרון", "512GB SSD NVMe", "2× Thunderbolt 4 · Wi-Fi 6", "מחודש · סוללה חדשה מקורית"] },
   { sku: "83RR00DXIV", aka: "15IWC11 15ICW11 IWC11 ICW11", cat: "home", brand: "Lenovo", name: "Lenovo IdeaPad Slim 3 15 · Core 5 320 · 16GB · 512GB",
-    img: "images/ideapad-slim3-15iwc11/01.jpg", page: "laptop-lenovo-ideapad-slim3-15iwc11-core5-320-16gb-512gb.html", price: "3,049", deal: "דור חדש · מסך 400 ניט",
+    img: "images/ideapad-slim3-15iwc11/01.jpg", page: "laptop-lenovo-ideapad-slim3-15iwc11-core5-320-16gb-512gb.html", price: "3,149", deal: "דור חדש · מסך 400 ניט",
     tagline: "דור 2026 חסכוני בחשמל, עם מסך בהיר במיוחד של 400 ניט",
     specs: ["מסך 15.3 אינץ' ‏400 ניט", "Intel Core 5 320 · דור 2026", "16GB DDR5 (עד 32GB)", "512GB SSD NVMe", "סוללה 60Wh · Wi-Fi 6", "אחריות שנה"] },
   { sku: "83RR00F2IV", aka: "15IWC11 15ICW11 IWC11 ICW11", cat: "home", brand: "Lenovo", name: "Lenovo IdeaPad Slim 3 15 · Core 7 350 · 16GB · 1TB · מגע",
