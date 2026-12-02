@@ -120,6 +120,10 @@ const PRODUCTS = [
     price: "1,500", deal: "יחידות בודדות במלאי",
     tagline: "ThinkPad עסקי עם מסך מגע · אפשר גם עם 16GB ב-₪1,650",
     specs: ["מסך מגע 14 אינץ'", "Intel Core i7 דור 10", "8GB זיכרון (או 16GB ב-₪1,650)", "256GB SSD", "סוללה במצב מעולה", "אחריות מלאה לחצי שנה"] },
+  { sku: "TP14G2-I7-1165G7-16-512-R", cat: "refurbished", also: ['business'], brand: "Lenovo ThinkPad", name: "Lenovo ThinkPad T14 Gen 2 מחודש · i7-1165G7 · 16GB · 512GB",
+    img: "images/thinkpad-t14-g2/01.jpg", page: "laptop-thinkpad-t14-gen2-i7-1165g7-16gb-512gb-refurbished.html", price: "1,990", deal: "כמו חדש · פי 2 זיכרון ואחסון",
+    tagline: "i7 דור 11 עם פי 2 זיכרון ואחסון · כמו חדש · שנת אחריות",
+    specs: ["מסך 14 אינץ' Full HD", "Intel Core i7-1165G7 דור 11", "16GB זיכרון (פי 2)", "512GB SSD (פי 2)", "2× Thunderbolt 4 · סוללה מעולה", "מחודש · כמו חדש · שנת אחריות"] },
 
   { sku: "EB840-R-I7-8", cat: "refurbished", brand: "HP EliteBook", name: "HP EliteBook 840 מחודש · i7 דור 8 · מסך מגע",
     img: "images/elitebook-840/01.jpg", page: "laptop-hp-elitebook-840-refurbished-i7-touch.html", price: "1,390", deal: "מסך מגע",
