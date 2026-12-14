@@ -598,6 +598,10 @@ const PRODUCTS = [
     img: "images/msi-thin15-b13ve/01.jpg", page: "laptop-msi-thin15-i7-13620h-rtx4050-16gb-512gb.html", price: "4,950", deal: "RTX 4050 · ‏16GB",
     tagline: "RTX 4050 ומעבד i7 מסדרת H · מסך 144Hz",
     specs: ["Intel Core i7-13620H ‏(10 ליבות)", "RTX 4050 6GB", "16GB DDR4 (עד 64GB)", "512GB SSD NVMe", "מסך 15.6 אינץ' ‏144Hz", "Wi-Fi 6E · מקלדת מוארת"] },
+  { sku: "V3607VU-RP229", cat: "arch", also: ['gaming'], brand: "ASUS", name: "ASUS Vivobook V16 · Core 7 240H · RTX 4050 · 32GB · 1TB",
+    img: "images/asus-v16-v3607/01.jpg", page: "laptop-asus-v16-v3607vu-core7-240h-rtx4050-32gb-1tb.html", deal: "RTX 4050 · ‏32GB", // מחיר לפי פנייה
+    tagline: "RTX 4050 ומעבד Core 7 מסדרת H · ‏32GB · ‏1TB",
+    specs: ["Intel Core 7 240H ‏(10 ליבות)", "RTX 4050 6GB", "32GB DDR5", "1TB SSD NVMe", "מסך 16 אינץ' ‏144Hz", "תקן צבאי · מקלדת מוארת"] },
   { sku: "THIN15-B13VE-32-512", cat: "arch", also: ['gaming'], brand: "MSI", name: "MSI Thin 15 · i7-13620H · RTX 4050 · 32GB · 512GB",
     img: "images/msi-thin15-b13ve/01.jpg", page: "laptop-msi-thin15-i7-13620h-rtx4050-32gb-512gb.html", price: "5,190", deal: "RTX 4050 · ‏32GB",
     tagline: "RTX 4050 ומעבד i7 מסדרת H · מסך 144Hz",
