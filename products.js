@@ -400,7 +400,8 @@ const PRODUCTS = [
     tagline: "27 אינץ' QHD ‏(2K) עם USB-C · ‏3 שנות אחריות",
     specs: ["27 אינץ' QHD ‏⁦2560×1440⁩ ‏IPS", "100Hz · ‏99% sRGB · ‏HDR10", "USB-C עם טעינה 15W + HDMI", "VESA · ‏3 שנות אחריות באתר"] },
   { sku: "S2725QC", cat: "monitors", brand: "Dell", name: "Dell 27 Plus 4K S2725QC", img: "images/monitors/s2725qc/01.jpg",
-    page: "monitor-dell-27-plus-4k-s2725qc-usb-c.html", price: "1,199", deal: "4K",
+    page: "monitor-dell-27-plus-4k-s2725qc-usb-c.html", soldOut: true, // חסר זמנית במלאי: להחזיר price: "1,199" ולמחוק את soldOut
+    deal: "4K",
     tagline: "27 אינץ' 4K ‏120Hz עם USB-C",
     specs: ["27 אינץ' 4K UHD ‏IPS", "120Hz · ‏99% sRGB", "USB-C עם טעינה 65W", "רמקולים ⁦2×5W⁩ · מעמד מתכוונן"] },
   { sku: "P3424WEB", cat: "monitors", brand: "Dell", name: "Dell Pro 34 Curved P3424WEB", img: "images/monitors/p3424web/01.jpg",
