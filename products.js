@@ -505,7 +505,7 @@ const PRODUCTS = [
     tagline: "i7 מסדרת HX, ‏RTX 4050 ו-32GB · שנת אחריות",
     specs: ["Intel Core i7-13650HX ‏(14 ליבות)", "RTX 4050 6GB · ‏105W", "32GB DDR5 · ‏1TB SSD", "מסך 15.6 אינץ' ‏144Hz", "מקלדת RGB · רשת RJ-45", "אחריות שנה"] },
   { sku: "83DV012XIV-3Y", cat: "arch", also: ["gaming"], brand: "Lenovo", name: "Lenovo LOQ 15 · i7-13650HX · RTX 4050 · 32GB · 1TB · 3 שנות אחריות",
-    img: "images/loq15irx9/01.jpg", page: "laptop-lenovo-loq15-i7-13650hx-rtx4050-32gb-3y.html", price: "6,636", deal: "3 שנות אחריות באתר",
+    img: "images/loq15irx9/01.jpg", page: "laptop-lenovo-loq15-i7-13650hx-rtx4050-32gb-3y.html", price: "6,280", deal: "3 שנות אחריות באתר",
     tagline: "אותו מחשב עם 3 שנות אחריות באתר הלקוח",
     specs: ["Intel Core i7-13650HX ‏(14 ליבות)", "RTX 4050 6GB · ‏105W", "32GB DDR5 · ‏1TB SSD", "מסך 15.6 אינץ' ‏144Hz", "מקלדת RGB · רשת RJ-45", "3 שנות אחריות באתר הלקוח"] },
   { sku: "LOQ15-I5-4050-16-D", cat: "arch", also: ["gaming"], brand: "Lenovo", name: "Lenovo LOQ 15 · i5-13450HX · RTX 4050 · 16GB · מחשב תצוגה",
