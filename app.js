@@ -251,7 +251,9 @@ function render() {
       const keep = scored.filter(s => required === 0 || (best > 0 && s.score === best));
       partial = required > 0 && best < required && keep.length > 0;
       const ranker = need.find(i => i.rank);
-      keep.sort((a, b) => (ranker ? ranker.rank(b.m) - ranker.rank(a.m) : 0) || ((a.m.price ?? 1e9) - (b.m.price ?? 1e9)));
+      // pin: "<category>" keeps a product first among the search results inside that category
+      const pinned = m => (m.p.pin && m.p.pin === current.id ? 1 : 0);
+      keep.sort((a, b) => (pinned(b.m) - pinned(a.m)) || (ranker ? ranker.rank(b.m) - ranker.rank(a.m) : 0) || ((a.m.price ?? 1e9) - (b.m.price ?? 1e9)));
       match = keep.map(s => s.c);
       grid.append(...match, ...cards.filter(c => !match.includes(c)));
       understood.replaceChildren(el("span", "su-label", partial ? "לא מצאנו מוצר שעונה על הכל. הכי קרובים ל:" : "חיפוש חכם, הבנתי:"));

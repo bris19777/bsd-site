@@ -56,7 +56,8 @@ const PRODUCTS = [
     tagline: "מסך מגע 16 אינץ', סוללה ליום שלם ו-3 שנות אחריות",
     specs: ["מסך מגע 16 אינץ' ‏⁦1920×1200⁩", "Snapdragon C ‏8 ליבות", "8GB זיכרון", "256GB SSD", "Windows 11 Home · Wi-Fi 6E", "3 שנות אחריות"] },
   { sku: "83K1-I7-1TB", cat: "home", also: ["recommended", "programming"], brand: "Lenovo", name: "Lenovo IdeaPad Slim 3 15 · i7-13620H · 1TB",
-    img: "images/83K100W3IV/2.avif", page: "laptop-ideapad-slim3-i7-13620h-1tb.html", price: "3,450", deal: "Core i7 · ‏1TB",
+    img: "images/83K100W3IV/2.avif", page: "laptop-ideapad-slim3-i7-13620h-1tb.html", soldOut: true, // חסר זמנית במלאי: להחזיר price: "3,450" ולמחוק את soldOut
+    deal: "Core i7 · ‏1TB",
     tagline: "i7 בהספק 45W, ‏1TB, גוף מתכת ומסך 15.3 אינץ' בהיר",
     specs: ["מסך 15.3 אינץ' WUXGA IPS", "Intel Core i7-13620H (45W)", "16GB DDR5", "1TB SSD NVMe", "חלק עליון מאלומיניום", "אחריות שנה באתר הלקוח"] },
   { sku: "P14SG5-U7-32-512-LN", cat: "business", also: ['recommended', 'deals', 'programming'], brand: "Lenovo", name: "Lenovo ThinkPad P14s Gen 5 · Ultra 7 155H · 32GB · 512GB · כמו חדש",
@@ -77,7 +78,8 @@ const PRODUCTS = [
     specs: ["מסך מגע 15.3 אינץ' WUXGA", "Intel Core i7-13620H (45W)", "16GB DDR5", "1TB SSD NVMe", "חלק עליון מאלומיניום", "אחריות שנה באתר הלקוח"] },
 
   { sku: "83K1-I7-512", cat: "home", also: ["recommended", "programming"], brand: "Lenovo", name: "Lenovo IdeaPad Slim 3 15 · i7-13620H · 512GB",
-    img: "images/83K100W3IV/2.avif", page: "laptop-ideapad-slim3-i7-13620h-512gb.html", price: "3,290",
+    img: "images/83K100W3IV/2.avif", page: "laptop-ideapad-slim3-i7-13620h-512gb.html", soldOut: true, // חסר זמנית במלאי: להחזיר price: "3,290" ולמחוק את soldOut
+   
     tagline: "i7 בהספק 45W, גוף מתכת ומסך 15.3 אינץ' בהיר",
     specs: ["מסך 15.3 אינץ' WUXGA IPS", "Intel Core i7-13620H (45W)", "16GB DDR5", "512GB SSD NVMe", "חלק עליון מאלומיניום", "אחריות שנה באתר הלקוח"] },
 
@@ -93,15 +95,17 @@ const PRODUCTS = [
     specs: ["Intel Core 9 270H: ‏14 ליבות / 20 תהליכונים", "16GB DDR5 (אפשרות ל-24GB או 40GB)", "1TB SSD NVMe", "מסך 16 אינץ' WUXGA ‏16:10", "Windows 11", "אחריות יצרן לשנה"] },
 
   { sku: "83K100KPIV", cat: "home", also: ["recommended"], brand: "Lenovo", name: "Lenovo IdeaPad Slim 3 15 · i5-13420H · 16GB",
-    img: "images/83K100W3IV/2.avif", page: "laptop-ideapad-slim3-i5-13420h-16gb.html", price: "2,950",
+    img: "images/83K100W3IV/2.avif", page: "laptop-ideapad-slim3-i5-13420h-16gb.html", soldOut: true, // חסר זמנית במלאי: להחזיר price: "2,950" ולמחוק את soldOut
+   
     tagline: "מסך IPS בהיר ומעבד i5 מהיר מסדרת H",
     specs: ["מסך 15.3 אינץ' IPS בהיר (300 ניטים)", "Intel Core i5-13420H, עד 4.6GHz", "16GB DDR5", "512GB SSD NVMe", "Windows 11 Home", "אחריות שנה באתר הלקוח"] },
   { sku: "83K1-I5-8GB", cat: "home", also: ["recommended"], brand: "Lenovo", name: "Lenovo IdeaPad Slim 3 15 · i5-13420H · 8GB",
-    img: "images/83K100W3IV/2.avif", page: "laptop-ideapad-slim3-i5-13420h-8gb.html", price: "2,579",
+    img: "images/83K100W3IV/2.avif", page: "laptop-ideapad-slim3-i5-13420h-8gb.html", soldOut: true, // חסר זמנית במלאי: להחזיר price: "2,579" ולמחוק את soldOut
+   
     tagline: "מסך IPS בהיר ומעבד i5 מהיר, במחיר משתלם",
     specs: ["מסך 15.3 אינץ' IPS בהיר (300 ניטים)", "Intel Core i5-13420H, עד 4.6GHz", "8GB DDR5 (ניתן להרחבה)", "512GB SSD NVMe", "Windows 11 Home", "אחריות שנה באתר הלקוח"] },
   { sku: "83K1-I5-8GB-256", cat: "home", brand: "Lenovo", name: "Lenovo IdeaPad Slim 3 15 · i5-13420H · 8GB · 256GB",
-    img: "images/83K100W3IV/2.avif", page: "laptop-ideapad-slim3-i5-13420h-8gb-256gb.html", price: "2,356",
+    img: "images/83K100W3IV/2.avif", page: "laptop-ideapad-slim3-i5-13420h-8gb-256gb.html", price: "2,590",
     tagline: "מסך IPS בהיר ומעבד i5 מהיר, במחיר הנמוך ביותר",
     specs: ["מסך 15.3 אינץ' IPS בהיר (300 ניטים)", "Intel Core i5-13420H, עד 4.6GHz", "8GB DDR5 (ניתן להרחבה)", "256GB SSD NVMe", "Windows 11 Home", "אחריות שנה באתר הלקוח"] },
 
@@ -277,6 +281,10 @@ const PRODUCTS = [
     img: "images/macbook-pro-16-intel/01.jpg", page: "laptop-macbook-pro-16-intel-i9-32gb-1tb.html", price: "2,990", deal: "32GB זיכרון",
     tagline: "32GB זיכרון וכרטיס מסך ייעודי · כולל Windows, התקנות מלאות ושנת אחריות",
     specs: ["32GB זיכרון DDR4", "Intel Core i9 דור 9: ‏8 ליבות", "1TB SSD", "כרטיס מסך Radeon Pro 5500M ‏4GB", "מחודש כמו חדש · בדוק במעבדה מקצועית", "כולל Windows והתקנות · שנת אחריות"] },
+  { sku: "13HR001JIV", cat: "desktop", brand: "Lenovo", name: "Lenovo ThinkCentre neo 50q Gen 6 · Core Ultra 5 · Windows 11 Pro", pin: "desktop", windows: true,
+    img: "images/thinkcentre-neo50q-g6/01.jpg", page: "desktop-thinkcentre-neo50q-g6-ultra5-226v-win11pro.html", price: "2,990", deal: "Windows 11 Pro",
+    tagline: "מחשב מיני של ליטר אחד · Windows 11 Pro מקורי",
+    specs: ["Intel Core Ultra 5 226V", "16GB LPDDR5X", "512GB SSD", "Windows 11 Pro", "כולל מקלדת ועכבר", "3 שנות אחריות באתר"] },
   { sku: "M70QG5-14500T", cat: "desktop", also: ["recommended"], brand: "Lenovo ThinkCentre", name: "Lenovo ThinkCentre M70q Tiny Gen 5",
     img: "images/m70q-gen5/m70q-01.jpg", page: "desktop-lenovo-m70q-gen5-i5-14500t.html", price: "2,990", deal: "מעבד שולחני",
     tagline: "מעבד שולחני אמיתי, לא מעבד נייד, בגוף זעיר",
