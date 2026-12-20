@@ -463,7 +463,7 @@ const PRODUCTS = [
     tagline: "מקלדת אלחוטית ועכבר אלחוטי עם מקלט USB זעיר, עברית / אנגלית",
     specs: ["מקלדת מלאה עם מקשי ספרות", "עכבר אופטי 1200DPI", "אלחוטי 2.4GHz · מקלט Nano USB", "עברית / אנגלית · שחור"] },
   { sku: "D16BQEA", cat: "home", also: ["programming"], brand: "HP", name: "HP 15 · Core Ultra 7 155H · 24GB · 1TB",
-    img: "images/hp15-fd1053nj/01.jpg", page: "laptop-hp-15-fd1053nj-ultra7-155h-24gb-1tb.html", price: "3,890", deal: "מעבד סדרת H",
+    img: "images/hp15-fd1053nj/01.jpg", page: "laptop-hp-15-fd1053nj-ultra7-155h-24gb-1tb.html", deal: "מעבד סדרת H", // מחיר לפי פנייה (היה 3,890)
     tagline: "1TB במקום 512GB · ‏24GB במקום 16GB · מעבד H ולא U · ‏3 שנות אחריות",
     specs: ["Intel Core Ultra 7 155H (סדרת H, לא U)", "24GB DDR5 (במקום 16GB)", "1TB SSD (במקום 512GB)", "מסך 15.6 אינץ' Full HD", "גרפיקת Intel Arc", "3 שנות אחריות (במקום שנה)"] },
   { sku: "D79XNEA", cat: "home", brand: "HP", name: "HP 15 · Core 5 120U · 16GB · Windows 11",
