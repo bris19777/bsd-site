@@ -115,10 +115,10 @@ def run():
         orig = src
         src = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: FOOTER, src, count=1, flags=re.S)
         # "prices/stock not binding" notice right under the header, on every page
-        if "<!-- notice -->" in src:
-            src = re.sub(r"  <!-- notice -->.*?<!-- notice -->", lambda _: NOTICE, src, count=1, flags=re.S)
-        elif "  </header>\n" in src:
-            src = src.replace("  </header>\n", "  </header>\n" + NOTICE + "\n", 1)
+        # it sits inside the sticky header, so it stays visible while scrolling
+        src = re.sub(r"  <!-- notice -->.*?<!-- notice -->\n", "", src, flags=re.S)
+        if "  </header>\n" in src:
+            src = src.replace("  </header>\n", NOTICE + "\n  </header>\n", 1)
         # smart-search box at the top of every page except the home page (there it sits under the guide teaser)
         if p.name != "index.html":
             if "<!-- topsearch -->" in src:

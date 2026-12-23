@@ -16,7 +16,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+html { scroll-behavior: smooth; scroll-padding-top: 130px; }
 body {
   margin: 0;
   font-family: "Rubik", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
@@ -870,9 +870,14 @@ a.pe-cash:hover { border-color: #11703A; }
   .sp-go { margin: 0; justify-self: end; }
 }
 
-/* site-wide notice: prices and stock are not binding */
-.site-notice { font-size: 13.5px; line-height: 1.5; color: #5b4a12; }
-.site-notice a { color: var(--accent, #2F7FE6); font-weight: 700; white-space: nowrap; }
-.site-notice-top { background: #fff8e1; border-bottom: 1px solid #f1e0a6; text-align: center; }
-.site-notice-top .wrap { padding-top: 7px; padding-bottom: 7px; }
-.site-notice-foot { background: #fff8e1; border: 1px solid #f1e0a6; border-radius: 10px; padding: 10px 14px; margin: 18px 0 0; text-align: center; }
+/* site-wide notice: prices and stock are not binding (inside the sticky header) */
+.site-notice { font-size: 16px; line-height: 1.5; font-weight: 600; color: #4a3b07; }
+.site-notice a { color: var(--accent, #2F7FE6); font-weight: 800; white-space: nowrap; text-decoration: underline; }
+.site-notice-top { background: #ffecb3; border-top: 1px solid #f1d27a; text-align: center; }
+.site-notice-top .wrap { padding-top: 10px; padding-bottom: 10px; }
+.site-notice-foot { background: #fff3cd; border: 1px solid #f1d27a; border-radius: 10px; padding: 14px 18px; margin: 18px 0 0; text-align: center; }
+@media (max-width: 640px) {
+  .site-notice { font-size: 14px; }
+  .site-notice-top .wrap { padding-top: 7px; padding-bottom: 7px; }
+  html { scroll-padding-top: 180px; }
+}
