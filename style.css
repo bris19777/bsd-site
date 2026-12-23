@@ -869,3 +869,10 @@ a.pe-cash:hover { border-color: #11703A; }
   .sp-price b { font-size: 28px; }
   .sp-go { margin: 0; justify-self: end; }
 }
+
+/* site-wide notice: prices and stock are not binding */
+.site-notice { font-size: 13.5px; line-height: 1.5; color: #5b4a12; }
+.site-notice a { color: var(--accent, #2F7FE6); font-weight: 700; white-space: nowrap; }
+.site-notice-top { background: #fff8e1; border-bottom: 1px solid #f1e0a6; text-align: center; }
+.site-notice-top .wrap { padding-top: 7px; padding-bottom: 7px; }
+.site-notice-foot { background: #fff8e1; border: 1px solid #f1e0a6; border-radius: 10px; padding: 10px 14px; margin: 18px 0 0; text-align: center; }

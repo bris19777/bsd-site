@@ -77,6 +77,7 @@ FOOTER = '''<footer class="site-footer">
           </ul>
         </div>
       </div>
+      <p class="site-notice site-notice-foot">ℹ️ האתר אינו מתעדכן מדי יום, ולכן המחירים והמלאי אינם מחייבים. אנחנו משתדלים להסיר מוצרים שאזלו מהמלאי. <a data-wa="שלום, הגעתי מהאתר ורציתי לבדוק מחיר ומלאי" data-nomail href="#">צרו קשר ונענה לכם</a></p>
       <div class="foot-bottom">
         <p>© <span id="year"></span> BSD מחשבים · מכירה, שירות ותמיכה · <span class="nowrap" dir="ltr">054-457-8946</span></p>
         <p class="small">התמונות להמחשה בלבד. המפרט עשוי להשתנות בהתאם ליצרן.</p>
@@ -96,6 +97,10 @@ TOPSEARCH = """  <!-- topsearch -->
   </form>
   <!-- topsearch -->"""
 
+NOTICE = """  <!-- notice -->
+  <div class="site-notice site-notice-top"><div class="wrap">ℹ️ האתר אינו מתעדכן מדי יום, ולכן המחירים והמלאי אינם מחייבים. אנחנו משתדלים להסיר מוצרים שאזלו מהמלאי. <a data-wa="שלום, הגעתי מהאתר ורציתי לבדוק מחיר ומלאי" data-nomail href="#">צרו קשר ונענה לכם</a></div></div>
+  <!-- notice -->"""
+
 SHARED = ["style.css", "contact.js", "products.js", "deals.js", "app.js", "guides.js"]
 
 def run():
@@ -109,6 +114,11 @@ def run():
             continue
         orig = src
         src = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: FOOTER, src, count=1, flags=re.S)
+        # "prices/stock not binding" notice right under the header, on every page
+        if "<!-- notice -->" in src:
+            src = re.sub(r"  <!-- notice -->.*?<!-- notice -->", lambda _: NOTICE, src, count=1, flags=re.S)
+        elif "  </header>\n" in src:
+            src = src.replace("  </header>\n", "  </header>\n" + NOTICE + "\n", 1)
         # smart-search box at the top of every page except the home page (there it sits under the guide teaser)
         if p.name != "index.html":
             if "<!-- topsearch -->" in src:
