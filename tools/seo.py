@@ -6,6 +6,8 @@
 - wraps "2560×1600"-style numbers in LTR isolates so RTL text doesn't reverse them
 """
 import datetime, html, pathlib, re, subprocess
+import runpy
+runpy.run_path(str(pathlib.Path(__file__).resolve().parent / "added.py"), run_name="__main__")  # dates for newest-first order
 
 SITE = "https://bsd-comp.com/"
 ROOT = pathlib.Path(__file__).resolve().parent.parent

@@ -3,6 +3,7 @@
 const DEALS = [
   {
     "sku": "MZ-E14-GEN5",
+    "added": "2026-10-08T10:53",
     "cat": "deals",
     "brand": "Lenovo",
     "name": "Lenovo ThinkPad E14 Gen 5 · Ryzen 5 7530U",
@@ -26,6 +27,7 @@ const DEALS = [
   },
   {
     "sku": "MZ-E14-GEN6",
+    "added": "2026-10-08T10:53",
     "cat": "deals",
     "brand": "Lenovo",
     "name": "Lenovo ThinkPad E14 Gen 6 · Ryzen 5 7535U",
@@ -50,6 +52,7 @@ const DEALS = [
   },
   {
     "sku": "MZ-THINKBOOK14-G8",
+    "added": "2026-10-08T10:53",
     "cat": "deals",
     "brand": "Lenovo",
     "name": "Lenovo ThinkBook 14 G8 · Ultra 5 225U",
@@ -73,6 +76,7 @@ const DEALS = [
   },
   {
     "sku": "MZ-VOSTRO5402",
+    "added": "2026-10-08T10:53",
     "cat": "deals",
     "brand": "Dell",
     "name": "Dell Vostro 5402 · i5-1135G7",
@@ -96,6 +100,7 @@ const DEALS = [
   },
   {
     "sku": "MZ-X1-CARBON-GEN9",
+    "added": "2026-10-08T12:25",
     "cat": "deals",
     "brand": "Lenovo",
     "name": "Lenovo ThinkPad X1 Carbon Gen 9 · 4G LTE · i7-1165G7",
@@ -120,6 +125,7 @@ const DEALS = [
   },
   {
     "sku": "MZ-X1-CARBON-GEN9-WIFI",
+    "added": "2026-10-08T12:30",
     "cat": "deals",
     "brand": "Lenovo",
     "name": "Lenovo ThinkPad X1 Carbon Gen 9 · מסך מגע · i7-1165G7",
@@ -144,6 +150,7 @@ const DEALS = [
   },
   {
     "sku": "MZ-THINKBOOK-PLUS-G3",
+    "added": "2026-10-10T20:07",
     "cat": "deals",
     "brand": "Lenovo",
     "name": "Lenovo ThinkBook Plus G3 · מסך כפול · i7-12700H",
@@ -167,6 +174,7 @@ const DEALS = [
   },
   {
     "sku": "MZ-X1-NANO-GEN2",
+    "added": "2026-10-10T20:23",
     "cat": "deals",
     "brand": "Lenovo",
     "name": "Lenovo ThinkPad X1 Nano Gen 2 · 4G LTE · i7-1260P",
@@ -194,6 +202,7 @@ const DEALS = [
   },
   {
     "sku": "MZ-ZENBOOK14-UX3405CA",
+    "added": "2026-10-10T20:38",
     "cat": "deals",
     "brand": "ASUS",
     "name": "ASUS Zenbook 14 OLED · Ultra 7 255H",
@@ -220,6 +229,7 @@ const DEALS = [
   },
   {
     "sku": "MZ-X1-CARBON-GEN9-I5",
+    "added": "2026-10-14T08:26",
     "cat": "deals",
     "brand": "Lenovo",
     "name": "Lenovo ThinkPad X1 Carbon Gen 9 · i5 דור 11",
