@@ -541,9 +541,9 @@ const PRODUCTS = [
     tagline: "64GB DDR5, ‏RTX 5060 Ti ו-Samsung 990 PRO · התקנה באתר הלקוח",
     specs: ["Intel Core Ultra 7 265K ‏(20 ליבות)", "RTX 5060 Ti", "64GB DDR5-5600", "2TB Samsung 990 PRO", "מארז שקט Antec P10 FLUX · ‏850W", "משלוח והתקנה באתר הלקוח"] },
   { sku: "BSD-PC-I7-14700-A2000", added: "2026-10-21T08:25", cat: "desktop", also: ["gaming"], brand: "BSD מחשבים", name: "מחשב נייח לאדריכלות ודפוס · Core i7-14700 · NVIDIA RTX A2000",
-    img: "images/pc-i7-14700-5060/01.jpg", page: "desktop-pc-i7-14700-rtx-a2000-32gb-1tb-4tb.html", price: "7,190", deal: "RTX A2000 מקצועי",
-    tagline: "תחנת עבודה לאדריכלות ודפוס עם כרטיס NVIDIA מקצועי",
-    specs: ["Intel Core i7-14700 ‏(20 ליבות)", "NVIDIA RTX A2000 מקצועי", "32GB DDR4", "1TB SSD NVMe + ‏4TB", "עד 4 מסכים · צבע 10-bit", "סט אלחוטי Lenovo"] },
+    img: "images/pc-i7-14700-5060/01.jpg", page: "desktop-pc-i7-14700-rtx-a2000-32gb-1tb-4tb.html", price: "6,290", deal: "RTX A2000 מקצועי",
+    tagline: "תחנת עבודה לאדריכלות ודפוס עם כרטיס NVIDIA מקצועי · דיסק 4TB נוסף ב-₪790",
+    specs: ["Intel Core i7-14700 ‏(20 ליבות)", "NVIDIA RTX A2000 מקצועי", "32GB DDR4", "1TB SSD NVMe", "עד 4 מסכים · צבע 10-bit", "סט אלחוטי Lenovo"] },
   { sku: "X13G5-U7-32-512-R", added: "2026-10-21T08:38", cat: "refurbished", also: ['business'], brand: "Lenovo", name: "Lenovo ThinkPad X13 Gen 5 · Ultra 7 · 32GB · 512GB · מחודש",
     img: "images/thinkpad-x13-g5/01.jpg", page: "laptop-thinkpad-x13-gen5-ultra7-155u-32gb-refurbished.html", soldOut: true, // חסר זמנית במלאי: להחזיר price: "3,390" ולמחוק את soldOut
     was: "12,149", deal: "מחודש · אחריות יצרן",

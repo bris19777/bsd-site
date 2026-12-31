@@ -881,3 +881,12 @@ a.pe-cash:hover { border-color: #11703A; }
   .site-notice-top .wrap { padding-top: 7px; padding-bottom: 7px; }
   html { scroll-padding-top: 180px; }
 }
+
+/* big paid add-on banner above the price box */
+.addon-big { display: flex; align-items: center; gap: 14px; background: #FFF6DF; border: 2px solid #F0B429; border-radius: 16px; padding: 16px 18px; margin: 0 0 16px; }
+.addon-big .addon-ic { font-size: 34px; line-height: 1; }
+.addon-big div { flex: 1; min-width: 0; }
+.addon-big strong { display: block; font-size: 22px; font-weight: 800; color: var(--navy); line-height: 1.25; }
+.addon-big small { display: block; font-size: 14px; color: var(--muted); margin-top: 2px; }
+.addon-big b { font-size: 32px; font-weight: 800; color: var(--navy); white-space: nowrap; direction: ltr; }
+@media (max-width: 480px) { .addon-big { padding: 14px 12px; gap: 10px; } .addon-big strong { font-size: 19px; } .addon-big b { font-size: 25px; } .addon-big .addon-ic { font-size: 26px; } }
